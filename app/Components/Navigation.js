@@ -28,7 +28,7 @@ const Navigation = () => {
                     <div className="hidden md:flex items-center space-x-8">
                         {["Home", "Committees", "FAQ", "Join"].map((item, index) => (
                             <a
-                                key={item}
+                                key={index}
                                 href={`#${item.toLowerCase().replace("committees", "technical")}`}
                                 className="text-sm font-medium text-gray-400 hover:text-white transition-all duration-300 relative group hover:-translate-y-0.5"
                             >

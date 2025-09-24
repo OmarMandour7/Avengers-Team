@@ -79,7 +79,9 @@ const HeroSection = () => {
                             >
                                 <div className="absolute inset-0 bg-gradient-to-br from-red-500/20 via-transparent to-blue-500/20 z-10"></div>
                                 <div className="w-full h-full bg-gray-800 flex items-center justify-center text-white text-lg">
-                                    {image.alt}
+
+
+                                    <Image  src={`${image.src}`} height={400} width={400} alt="hi"/>
                                 </div>
                             </div>
                         ))}
