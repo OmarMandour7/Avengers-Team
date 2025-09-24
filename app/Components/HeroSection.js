@@ -68,10 +68,26 @@ const HeroSection = () => {
                     {/* Hero Images Grid */}
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
                         {[
-                            { alt: "Avengers tech team", className: "lg:col-span-2" },
-                            { alt: "Coding workspace", className: "" },
-                            { alt: "Tech innovation", className: "" },
-                            { alt: "Digital innovation", className: "lg:col-span-2" }
+                            {
+                                src: "https://images.unsplash.com/photo-1646579886741-12b59840c63f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aWJyYW50JTIwdGVjaG5vbG9neSUyMHRlYW18ZW58MXx8fHwxNzU3NDU3MDE2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+                                alt: "Avengers tech team",
+                                className: "lg:col-span-2"
+                            },
+                            {
+                                src: "https://images.unsplash.com/photo-1753715613373-90b1ea010731?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGNvZGluZyUyMHdvcmtzcGFjZXxlbnwxfHx8fDE3NTczNjQ4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+                                alt: "Coding workspace",
+                                className: ""
+                            },
+                            {
+                                src: "https://images.unsplash.com/photo-1691405414557-3e2ddcc0850f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxuZW9uJTIwbGlnaHRzJTIwdGVjaHxlbnwxfHx8fDE3NTc0NTcwMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+                                alt: "Tech innovation",
+                                className: ""
+                            },
+                            {
+                                src: "https://images.unsplash.com/photo-1637150899351-0ce1779710c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxncmFkaWVudCUyMGhvbG9ncmFwaGljJTIwZGVzaWdufGVufDF8fHx8MTc1NzQ1NzAyNXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+                                alt: "Digital innovation",
+                                className: "lg:col-span-2"
+                            }
                         ].map((image, index) => (
                             <div
                                 key={index}
@@ -81,7 +97,7 @@ const HeroSection = () => {
                                 <div className="w-full h-full bg-gray-800 flex items-center justify-center text-white text-lg">
 
 
-                                    <Image  src={`${image.src}`} height={400} width={400} alt="hi"/>
+                                    <Image src={`${image.src}`} height={5000} width={5000} alt="hi"/>
                                 </div>
                             </div>
                         ))}
